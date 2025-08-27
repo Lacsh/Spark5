@@ -1,0 +1,163 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/ut"
+    android:padding="16dp">
+
+    <!-- Status -->
+
+    <!-- Connect Button -->
+
+    <!-- North Button -->
+
+    <!-- East Button -->
+
+    <!-- South Button -->
+
+    <!-- West Button -->
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="178dp"
+        android:layout_height="38dp"
+        android:text="Disconnected"
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.547"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.081" />
+
+    <Button
+        android:id="@+id/connectBtn"
+        android:layout_width="221dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="52dp"
+        android:backgroundTint="#fe7f2d"
+        android:text="Connect to Ramanbaug's"
+        android:textColor="#233d4d"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText"
+        app:layout_constraintVertical_bias="0.058" />
+
+    <Button
+        android:id="@+id/btnNorth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="North"
+        android:backgroundTint="#2e0d14"
+        android:textColor="#cec1a8"
+        app:layout_constraintBottom_toTopOf="@+id/btnSouth"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/connectBtn"
+        app:layout_constraintVertical_bias="0.278" />
+
+    <Button
+        android:id="@+id/btnEast"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="East"
+        android:backgroundTint="#2e0d14"
+        android:textColor="#cec1a8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.906"
+        app:layout_constraintStart_toEndOf="@+id/btnWest"
+        app:layout_constraintTop_toBottomOf="@+id/btnNorth"
+        app:layout_constraintVertical_bias="0.22" />
+
+    <Button
+        android:id="@+id/btnSouth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="South"
+        android:backgroundTint="#2e0d14"
+        android:textColor="#cec1a8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/connectBtn"
+        app:layout_constraintVertical_bias="0.743" />
+
+    <Button
+        android:id="@+id/btnWest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="West"
+        android:backgroundTint="#2e0d14"
+        android:textColor="#cec1a8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btnNorth"
+        app:layout_constraintHorizontal_bias="0.263"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnNorth"
+        app:layout_constraintVertical_bias="0.22" />
+
+    <ImageView
+        android:id="@+id/lights1"
+        android:layout_width="74dp"
+        android:layout_height="15dp"
+        android:layout_marginTop="220dp"
+        android:contentDescription="Three lights"
+        android:src="@drawable/lights"
+        app:layout_constraintBottom_toTopOf="@+id/btnNorth"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText" />
+
+    <ImageView
+        android:id="@+id/lights2"
+        android:layout_width="74dp"
+        android:layout_height="15dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="330dp"
+        android:contentDescription="Three lights"
+        android:src="@drawable/lights"
+        app:layout_constraintBottom_toTopOf="@+id/btnEast"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.911"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText" />
+
+    <ImageView
+        android:id="@+id/lights3"
+        android:layout_width="74dp"
+        android:layout_height="15dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="50dp"
+        android:contentDescription="Three lights"
+        android:src="@drawable/lights"
+        app:layout_constraintBottom_toTopOf="@+id/btnSouth"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.453"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageView
+        android:id="@+id/lights4"
+        android:layout_width="74dp"
+        android:layout_height="15dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="330dp"
+        android:contentDescription="Three lights"
+        android:src="@drawable/lights"
+        app:layout_constraintBottom_toTopOf="@+id/btnWest"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
